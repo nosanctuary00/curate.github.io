@@ -1,4 +1,4 @@
-}
+
 # Curate
 
 **Curate** is a personal discovery and organization platform for music and books.
